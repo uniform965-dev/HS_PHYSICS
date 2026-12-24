@@ -1,88 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>物理教學資源</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f1f5f9;
-            margin: 0;
-            padding: 30px 16px;
-            color: #1e293b;
-        }
-
-        main {
-            max-width: 800px;
-            margin: auto;
-        }
-
-        .card {
-            background: white;
-            padding: 24px;
-            margin: 16px 0;
-            border-radius: 14px;
-            box-shadow: 0 3px 12px #0000000d;
-        }
-
-        a {
-            display: inline-block;
-            padding: 12px 20px;
-            margin: 4px;
-            border-radius: 8px;
-            text-decoration: none;
-            color: white;
-            background: #2563eb;
-        }
-
-        .download {
-            background: #047857;
-        }
-
-        a:hover {
-            opacity: 0.8;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物理練習題｜單元 4–6</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f9;color:#122b49;font:16px/1.5 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif}
+main{width:min(850px,92%);margin:7vh auto}
+header{position:relative;overflow:hidden;background:#102e50;color:white;border-radius:20px;padding:36px;margin-bottom:24px}
+svg{position:absolute;right:-40px;top:0;height:100%;width:55%;opacity:.8}
+small{color:#7ce5d7;letter-spacing:3px;font-weight:700}
+h1{font-size:clamp(28px,5vw,40px);margin:10px 0 0;position:relative}
+article{background:white;display:flex;align-items:center;gap:14px;padding:24px;border:1px solid #dde5ec;border-radius:16px;margin:14px 0}
+b{background:#e3f6f3;color:#08685f;font-size:24px;border-radius:12px;padding:12px 16px}
+h2{font-size:20px;margin:0}
+span{font-size:14px;color:#52677d}
+div{margin-right:auto}
+a{color:#134579;font-weight:600;text-decoration:none;padding:11px 17px;border:1px solid #c7d5e2;border-radius:10px;text-align:center}
+a[download]{background:#15589b;color:white;border-color:#15589b}
+a:hover{box-shadow:0 3px 10px #102e5025;transform:translateY(-1px)}
+a:focus-visible{outline:3px solid #df8211;outline-offset:3px}
+@media(max-width:620px){main{margin:24px auto}header,article{padding:18px}article{display:grid;grid-template-columns:1fr 1fr;gap:12px}b{display:none}div{grid-column:1/-1}a{padding:11px 2px;font-size:15px}svg{opacity:.32}}
+</style>
 </head>
-
 <body>
 <main>
-
-    <h1>物理教學資源</h1>
-    <p>Physics Learning Resources</p>
-
-    <div class="card">
-        <h2>第一章　運動學</h2>
-
-        <a href="files/chapter01.pdf"
-           target="_blank">
-           線上閱讀
-        </a>
-
-        <a href="files/chapter01.pdf"
-           class="download" download>
-           下載 PDF
-        </a>
-    </div>
-
-    <div class="card">
-        <h2>第二章　牛頓運動定律</h2>
-
-        <a href="files/chapter02.pdf"
-           target="_blank">
-           線上閱讀
-        </a>
-
-        <a href="files/chapter02.pdf"
-           class="download" download>
-           下載 PDF
-        </a>
-    </div>
-
+<header>
+<svg viewBox="0 0 400 160" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+<path d="M0 48 C105 190 135 -95 238 78 S350 175 420 16" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 53 C105 184 135 -84 238 78 S350 165 420 22" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 58 C105 178 135 -73 238 78 S350 155 420 28" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 63 C105 172 135 -62 238 78 S350 145 420 34" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 68 C105 166 135 -51 238 78 S350 135 420 40" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 73 C105 160 135 -40 238 78 S350 125 420 46" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 78 C105 154 135 -29 238 78 S350 115 420 52" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 83 C105 148 135 -18 238 78 S350 105 420 58" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 88 C105 142 135 -7 238 78 S350 95 420 64" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 93 C105 136 135 4 238 78 S350 85 420 70" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 98 C105 130 135 15 238 78 S350 75 420 76" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 103 C105 124 135 26 238 78 S350 65 420 82" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 108 C105 118 135 37 238 78 S350 55 420 88" fill="none" stroke="#61dfd1" opacity=".65"/>
+<path d="M0 113 C105 112 135 48 238 78 S350 45 420 94" fill="none" stroke="#61dfd1" opacity=".65"/>
+</svg>
+<small>PHYSICS</small>
+<h1>物理練習題</h1>
+</header>
+<article>
+  <b aria-hidden="true">04</b>
+  <div><h2>第四單元</h2><span>Unit4.pdf</span></div>
+  <a href="Questions/Unit4.pdf" target="_blank" rel="noopener" aria-label="線上閱讀第四單元（另開分頁）">線上閱讀 ↗</a>
+  <a href="Questions/Unit4.pdf" download="Unit4.pdf" aria-label="下載第四單元 PDF">下載 PDF ↓</a>
+</article>
+<article>
+  <b aria-hidden="true">05</b>
+  <div><h2>第五單元</h2><span>Unit5.pdf</span></div>
+  <a href="Questions/Unit5.pdf" target="_blank" rel="noopener" aria-label="線上閱讀第五單元（另開分頁）">線上閱讀 ↗</a>
+  <a href="Questions/Unit5.pdf" download="Unit5.pdf" aria-label="下載第五單元 PDF">下載 PDF ↓</a>
+</article>
+<article>
+  <b aria-hidden="true">06</b>
+  <div><h2>第六單元</h2><span>Unit6.pdf</span></div>
+  <a href="Questions/Unit6.pdf" target="_blank" rel="noopener" aria-label="線上閱讀第六單元（另開分頁）">線上閱讀 ↗</a>
+  <a href="Questions/Unit6.pdf" download="Unit6.pdf" aria-label="下載第六單元 PDF">下載 PDF ↓</a>
+</article>
 </main>
 </body>
 </html>
